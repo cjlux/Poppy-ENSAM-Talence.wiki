@@ -1,1 +1,1 @@
-# Poppy @ [<img src="http://147.210.74.152/Poppy/Logos/Logo_AMPT_Bdx.png" width="150" height="50">] (http://www.ensam.eu/Campus-et-instituts/Campus-Bordeaux-talence)
+# Poppy @ [<img src="http://147.210.74.152/Poppy/Logos/Logo_AMPT_Bdx.png" width="190" height="70" align="middle">] (http://www.ensam.eu/Campus-et-instituts/Campus-Bordeaux-talence)
