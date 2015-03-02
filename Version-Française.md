@@ -10,7 +10,7 @@ Ce wiki propose une documentation orientée images/vidéos pour le montage de _P
 
 ***
 
-[ :construction: Montage, assemblage global](https://github.com/cjlux/Poppy-ENSAM-Talence/blob/French/Montage%20et%20assemblage%20global.md)
+[ Montage, assemblage global :construction: ](https://github.com/cjlux/Poppy-ENSAM-Talence/blob/French/Montage%20et%20assemblage%20global.md)
 
 
 ***
