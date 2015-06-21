@@ -14,7 +14,11 @@ Ce wiki propose une documentation orientée images/vidéos pour le montage de _P
 
 ***
 
-[ Câblage, premier démarrage du robot](https://github.com/cjlux/Poppy-ENSAM-Talence/blob/French/Montage%20des%20c%C3%A2bles.md)
+[ Câblage des servomoteurs](https://github.com/cjlux/Poppy-ENSAM-Talence/blob/French/Cablage%20des%20servomoteurs.md)
+
+***
+
+[ Premier démarrage de Poppy](https://github.com/cjlux/Poppy-ENSAM-Talence/blob/French/Premier%20d%C3%A9marrage.md)
 
 
 ***
