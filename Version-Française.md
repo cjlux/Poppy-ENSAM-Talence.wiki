@@ -6,7 +6,7 @@ Ce wiki propose une documentation orientée images/vidéos pour le montage de _P
 
 ***
 
-[Montage, paramétrage des servo-moteurs](https://github.com/cjlux/Poppy-ENSAM-Talence/blob/French/Montage%2C%20parm%C3%A9trage%20des%20servo-moteurs.md)
+[Montage, paramétrage des servomoteurs](https://github.com/cjlux/Poppy-ENSAM-Talence/blob/French/Montage%2C%20parm%C3%A9trage%20des%20servo-moteurs.md)
 
 ***
 
